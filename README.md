@@ -21,7 +21,7 @@ A simple, fast conversational chatbot built with **LangChain**, **HuggingFace In
 
 1. Clone the repository:
    ```bash
-   git clone https://github.com/<your-username>/<your-repo-name>.git
+   git clone https://github.com/<SiddharthPandey01>/<your-repo-name>.git
    cd <your-repo-name>
    ```
 
